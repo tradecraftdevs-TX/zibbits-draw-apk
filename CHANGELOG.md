@@ -2,6 +2,16 @@
 
 All versions of Zibbits Draw, newest at the top.
 
+## v2.5.0 (December 10, 2026)
+
+### Fixed
+- A painting you saved halfway now always opens again where you left off.
+- Bit, Bitbyte, Bit Mega and Glitch Entity have clearer drawing steps, with neat round eyes.
+
+### Improved
+- New app icon: Baby Acorny standing on a crayon drawing.
+- 16 Zibbits from Robot City, Valley of Giants and the Time Portal have new soft 3D pictures.
+
 ## v2.4.1 (December 9, 2026)
 
 ### Improved
