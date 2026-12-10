@@ -2,7 +2,7 @@
 
 All versions of Zibbits Draw, newest at the top.
 
-## v2.4.0 (unreleased)
+## v2.4.0 (December 9, 2026)
 
 ### Fixed
 - Hats and caps now fit the bunny BunBun.
@@ -10,6 +10,7 @@ All versions of Zibbits Draw, newest at the top.
 - Long names are no longer cut off in the shop.
 - The red cap in the shop can be seen again.
 - Fixed a problem when tapping colors before starting a drawing.
+- Capes can now be seen on Zibbits with wings.
 
 ### Improved
 - 12 worlds to explore, plus a Legendaries tab in the shop.
