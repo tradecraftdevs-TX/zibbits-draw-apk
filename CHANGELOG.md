@@ -2,6 +2,11 @@
 
 All versions of Zibbits Draw, newest at the top.
 
+## v2.4.1 (December 9, 2026)
+
+### Improved
+- The app now checks for updates only on Android phones and tablets.
+
 ## v2.4.0 (December 9, 2026)
 
 ### Fixed

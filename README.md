@@ -23,7 +23,7 @@ Get the latest version here:
 | `ZibbitsDraw.apk` | Zibbits Draw | The standard version, with ads. |
 | `ZibbitsDraw-Familia.apk` | Zibbits Draw Family | The family version, with no ads. |
 
-Each release also has the same files with the version number in the name (for example `ZibbitsDraw-v2.4.0.apk`).
+Each release also has the same files with the version number in the name (for example `ZibbitsDraw-v2.4.1.apk`).
 
 Direct download of the newest version:
 - Zibbits Draw: https://github.com/tradecraftdevs-TX/zibbits-draw-apk/releases/latest/download/ZibbitsDraw.apk
@@ -31,6 +31,6 @@ Direct download of the newest version:
 
 ## About this page
 
-This page has **no code**. It only has the download files (in [Releases](https://github.com/tradecraftdevs-TX/zibbits-draw-apk/releases)), and the list of changes. The app checks the newest release to tell you when an update is ready.
+This page has **no code**. It only has the download files (in [Releases](https://github.com/tradecraftdevs-TX/zibbits-draw-apk/releases)), and the list of changes. The Android app checks the newest release to tell you when an update is ready.
 
 See [CHANGELOG.md](CHANGELOG.md) to read what changed in each version.
